@@ -21,7 +21,7 @@ This guide takes you from the installation link to the three things the app is b
 
 Everything is created by the app's own setup through the same APIs a real customer would use. The company, tool and
 people are fictional: Kestrel Studio is a data-app platform with two environments, KS-DEV and KS-PROD. You play both
-the employee asking (Priya in the video) and the tool owner (Marco), with your own account.
+the employee asking and the tool owner, as in the video, with your own account.
 
 ## The 5-minute tour
 
