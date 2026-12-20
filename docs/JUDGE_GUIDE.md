@@ -23,7 +23,7 @@ Everything is created by the app's own setup through the same APIs a real custom
 people are fictional: Kestrel Studio is a data-app platform with two environments, KS-DEV and KS-PROD. You play both
 the employee asking and the tool owner, as in the video, with your own account.
 
-## The 5-minute tour
+## The quick tour (about 8 minutes)
 
 Short on time? These five steps show the idea; everything after them is optional. Each answer itself takes a few
 seconds; the minutes are installing and setting up.
@@ -31,10 +31,10 @@ seconds; the minutes are installing and setting up.
 | Step | What to do | About |
 | --- | --- | --- |
 | 1 | Open the installation link (section 1), click **Get app**, choose your site and accept the permissions | 2 min |
-| 2 | Jira settings → Marketplace apps → **Tool Passport setup** → **Set it all up**. No service desk needed yet. A panel lists what it built on your site and runs the 51 safety tests | 1 min |
-| 3 | Sidebar → Apps → **Tool Passport**. It opens on your **passport**: every capability of Kestrel Studio in KS-DEV and KS-PROD, checked as you. Click **Not ready** next to *Build a custom web front end or dashboard* for the card with its four stamps | 1 min |
-| 4 | Keep that tab open. In another tab, Assets → **Tool Passport Environments** → **KS-DEV** → set **Version** to **14.0** (section 6, step 2). Within 30 seconds, without a click, the passport marks the answers that changed: *KS-DEV moved from 13.2 to 14.0. Nobody asked.* Set it back to 13.2 after | 1 min |
-| 5 | Any Jira work item → the **Tool Passport** panel → **Check this story** (section 3), or your help center's box *Before you raise a request* (section 7) | 30 s |
+| 2 | Jira settings (gear icon) → **Marketplace apps** → **Tool Passport setup**, a small link in the left sidebar under **Apps** (skip Jira's big *Take me there* button) → **Set it all up**. No service desk needed yet. A panel lists what it built on your site and runs the 51 safety tests | 2 min |
+| 3 | Click the back arrow at the top left to leave the settings, then sidebar → Apps → **Tool Passport**. It opens on your **passport**: every capability of Kestrel Studio in KS-DEV and KS-PROD, checked as you. Click **Not ready** next to *Build a custom web front end or dashboard*. The card with its four stamps opens **below the table**, so scroll down to see it | 2 min |
+| 4 | Keep that tab open. In another tab, Assets → **Tool Passport Environments** → **KS-DEV** → set **Version** to **14.0** (section 6, step 2). Within 30 seconds, without a click, the passport marks the answers that changed: *KS-DEV moved from 13.2 to 14.0. Nobody asked.* Set it back to 13.2 after | 2 min |
+| 5 | Any Jira work item → the **Tool Passport** panel → **Check this story** (section 3), or your help center's box *Before you raise a request* (section 7). Both need a space on the site: if yours is brand new, make the service desk first (step 1.2, about 1 minute) | 30 s |
 
 With 10 more minutes: make a service desk (step 1.2), click **Set it all up** again, and try the guided fix (section
 4), where the card turns **Yes** by itself. Then **My tools**, where *Needs you* lists what the owner has to do, and
@@ -55,7 +55,7 @@ With 10 more minutes: make a service desk (step 1.2), click **Set it all up** ag
 2. **A service desk** (needed to raise requests, from section 4; you can ask before you make it). If your site has
    none, create one. On a brand-new site Jira opens on *Welcome to Service Collection*: click **Create space**. Otherwise use the sidebar, **Spaces → +**. Then choose **Service
    management** → **Basic IT service management** → **Use template**, give it a name (for example *Tool Passport
-   Desk*), pick any **Team type** (for example *Information technology*) and click **Create space**.
+   Desk*), pick any **Team type** if Jira asks for one, and click **Create space**.
 3. **Resolutions.** Open Jira settings (the gear icon at the top right) → **Work items** → **Resolutions**. If the
    list is empty, add two: **Done** and **Declined**. Without any resolutions, Jira won't let anyone resolve a
    request with an outcome. (Some new sites already have them; one of ours did, another didn't.)
@@ -69,7 +69,8 @@ with the request type **Get IT help**, **Done** approves and **Declined** declin
 box in your help center. Click **Set it
 all up** (**No Assets?** click **No Assets? Set up in registry mode**). It takes up to a minute. When the box says
 **Ready to ask**, go to section 3. No service desk yet? It loads the demo anyway, so you can ask straight away; make
-the desk later and click **Set it all up** again to turn on requests. If a line has a warning sign (for example, the
+the desk later, open this page again and click **Set it all up** once more to turn on requests. (The button shows
+again once the desk exists.) If a line has a warning sign (for example, the
 site has two service desks or no resolution named Done), do that one step below; the box keeps everything else.
 
 **Step by step.** The checklist shows each step as **Done** or **To do** and updates as you go.
@@ -127,7 +128,7 @@ fresh demo, as a member of `kestrel-dev-builders`:
 | Run jobs on GPU machines, Give an app its own web address | No | No | The tool can't (owner-verified) |
 | Secrets, audit log, roles, git, background tasks, scheduled jobs, runtime 3.9 | Yes | Yes | Owner-verified, and set up where needed |
 
-Click any answer to open its full card, with its stamps and next step. Capabilities nobody has verified yet (CSV
+Click any answer to open its full card, with its stamps and next step. The card opens below the table: scroll down. Capabilities nobody has verified yet (CSV
 export, email, websockets, and two more) are folded under **Not verified yet**; as the tool's owner you also see
 **Fill them in from your docs** there (section 5).
 
@@ -144,8 +145,9 @@ itself when the fix request is resolved, and again if a later upgrade changes it
 
 ## 4. Moment 2: the guided fix
 
-1. Ask the KS-DEV question again and click **Request the fix**. The card shows *Fix requested (TPD-…)* with a link
-   to the request, and the path's step becomes *Set up frontend build · TPD-…*. Keep the page open: while a request
+1. Ask the KS-DEV question again and click **Request the fix**. Under the card and your recent questions
+   you see *Fix requested (TPD-…)* with a **view request** link. Open that link in a new tab now: it goes away once
+   the answer changes. The path's step becomes *Set up frontend build · TPD-…*. Keep the page open: while a request
    is open, the card checks again every 10 seconds and shows a note when the answer changes by itself. The request is private, raised for you, and assigned to the tool owner (also you). It says what
    is missing and where the evidence came from, such as *Assets record TPENV-1*.
 2. Make the fix in Assets: sidebar → **Assets** → **Schemas** → **Tool Passport Environments** → **Tool
@@ -160,21 +162,22 @@ itself when the fix request is resolved, and again if a later upgrade changes it
      Build environments: standard, frontend
      Features enabled: uploads, scheduling
      ```
-3. Resolve the request: click **view request** on the card and then **Resolve this issue** (and confirm). This works
-   from the request's portal page straight away, even on a desk you created minutes ago. Within seconds the app
-   comments on the request with the new answer ("Answer now: Yes, with approval…"). If the Ask page is still open,
-   the card turns **Yes, with approval** by itself within about 10 seconds, with a note *Not ready → Yes, with
-   approval*; otherwise click **Ask again** under *Your recent questions*, or **Re-check**. If you added the answer to
+3. Go back to the Ask page. Within about 10 seconds the card turns **Yes, with approval** by itself, with a note
+   *Not ready → Yes, with approval*: the app saw the Assets record change. Now close the request: in the tab you
+   opened in step 1, click **Resolve this issue** (and confirm). No tab? Open your service desk → **Queues** → **All
+   open** → *Fix needed in KS-DEV* → **View request in portal**. This works straight away, even on a desk you created
+   minutes ago. Within seconds the app comments on the request with the new answer ("Answer now: Yes, with
+   approval…"); refresh the page to see it. If the card hasn't changed, click **Ask again** under *Your recent questions*, or **Re-check**. If you added the answer to
    a story, the app comments there too: *Tool Passport update: Yes, with approval (was Not ready)*.
 4. Click **Request approval**, open that request the same way and **Resolve this issue**. On our test site this set
    the resolution **Done**, the outcome you mapped to Approved, and the app answered "Answer now: Yes." The card turns
-   **Yes**, with the policy stamp *Approved · TPD-… · until* a date 30 days on. If the app instead says the approval is still pending, resolve
+   **Yes**, with the policy stamp *Approved · TPD-…*; click **Details** to see the date it lasts until, 30 days on. If the app instead says the approval is still pending, resolve
    it in Jira's agent view with the resolution **Done** (Jira can take about 10 minutes after you create a desk before
    it lets you act as an agent there).
 
 An approval counts only when the approver resolves it. In this demo the approver is the tool owner, which is you.
 
-Approvals don't last forever: the policy stamp reads *Approved · TPD-… · until* a date 30 days on, because the demo's
+Approvals don't last forever: **Details** shows *Approved · TPD-… · until* a date 30 days on, because the demo's
 design-review rule says approvals count for 30 days. After that the answer goes back to **Yes, with approval** with
 *Your approval TPD-… has expired*, and the path says *Get approval again*. The owner sets the number of days per rule
 (My tools → **Records** → **Show records** → **Policy rules**, *Approval lasts*); blank means no limit.
@@ -303,6 +306,7 @@ Jira stay in the desk. Nothing else is touched.
 
 | What you see | What to do |
 | --- | --- |
+| Jira asks *What kind of work do you do?* | It's Jira's own welcome question for a new site, not the app's. Pick any answer. |
 | A request opens in the customer portal | The desk is new and Jira doesn't count you as an agent yet (about 10 minutes). Use **Resolve this issue** on the portal page; that's enough for the demo. |
 | Resolving says *Resolution is required* with nothing to pick | Add the resolutions **Done** and **Declined** (step 1.3), then save Setup → **2. Approvals** again. |
 | **One more step** after Load demo data | The demo groups couldn't be made automatically. Follow the steps shown there. |
